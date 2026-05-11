@@ -1,0 +1,65 @@
+2026-05-09 17:54:32,025 - INFO - Cliente creado: Ana García
+2026-05-09 17:54:32,026 - ERROR - El email 'correo_sin_arroba' no tiene un formato válido.
+2026-05-09 17:54:32,026 - ERROR - El teléfono 'ABCD1234' debe contener solo números.
+2026-05-09 17:54:32,026 - INFO - Cliente creado: Carlos Mendoza
+2026-05-09 17:54:32,027 - ERROR - Especialidad 'cocina' no válida. Opciones: ['tecnologia', 'finanzas', 'legal', 'marketing']
+2026-05-09 17:54:32,027 - INFO - Reserva #1 confirmada. Cliente: Ana García | Costo: $150000.00
+2026-05-09 17:54:32,027 - INFO - Reserva #2 confirmada. Cliente: Carlos Mendoza | Costo: $171360.00
+2026-05-09 17:54:32,028 - ERROR - Reserva #3 fallida: La duración de la reserva de sala debe ser mayor a cero horas.
+2026-05-09 17:54:32,028 - ERROR - No se pudo confirmar la reserva #3.
+2026-05-09 17:54:32,029 - ERROR - Reserva #4 fallida: La sala no está disponible en este momento.
+2026-05-09 17:54:32,029 - ERROR - No se pudo confirmar la reserva #4.
+2026-05-09 17:54:32,029 - INFO - Reserva #1 cancelada por el cliente Ana García.
+2026-05-09 17:54:32,029 - ERROR - La reserva #1 ya estaba cancelada.
+2026-05-09 17:54:32,030 - INFO - Reserva #5 confirmada. Cliente: Ana García | Costo: $714000.00
+2026-05-09 17:57:29,533 - INFO - Cliente creado: Ana García
+2026-05-09 17:57:29,533 - ERROR - El email 'correo_sin_arroba' no tiene un formato válido.
+2026-05-09 17:57:29,533 - ERROR - El teléfono 'ABCD1234' debe contener solo números.
+2026-05-09 17:57:29,534 - INFO - Cliente creado: Carlos Mendoza
+2026-05-09 17:57:29,534 - ERROR - Especialidad 'cocina' no válida. Opciones: ['tecnologia', 'finanzas', 'legal', 'marketing']
+2026-05-09 17:57:29,535 - INFO - Reserva #1 confirmada. Cliente: Ana García | Costo: $150000.00
+2026-05-09 17:57:29,535 - INFO - Reserva #2 confirmada. Cliente: Carlos Mendoza | Costo: $171360.00
+2026-05-09 17:57:29,535 - ERROR - Reserva #3 fallida: La duración de la reserva de sala debe ser mayor a cero horas.
+2026-05-09 17:57:29,535 - ERROR - No se pudo confirmar la reserva #3.
+2026-05-09 17:57:29,536 - ERROR - Reserva #4 fallida: La sala no está disponible en este momento.
+2026-05-09 17:57:29,536 - ERROR - No se pudo confirmar la reserva #4.
+2026-05-09 17:57:29,536 - INFO - Reserva #1 cancelada por el cliente Ana García.
+2026-05-09 17:57:29,536 - ERROR - La reserva #1 ya estaba cancelada.
+2026-05-09 17:57:29,537 - INFO - Reserva #5 confirmada. Cliente: Ana García | Costo: $714000.00
+2026-05-09 18:30:32,809 - INFO - Servicio creado: Reserva de Sala (ID 1)
+2026-05-09 18:30:54,161 - ERROR - El email 'qwq' no tiene un formato válido.
+2026-05-09 18:31:05,902 - INFO - Cliente registrado: simon
+2026-05-09 18:31:21,338 - INFO - Servicio creado: Reserva de Sala (ID 2)
+2026-05-09 18:31:30,568 - INFO - Servicio creado: Alquiler de Equipo (ID 3)
+2026-05-09 18:31:58,525 - ERROR - Se ingresó un valor no numérico en la creación de reserva.
+2026-05-10 18:22:02,641 - ERROR - El teléfono '318689712-' debe contener solo números.
+2026-05-10 18:22:05,686 - INFO - Cliente registrado: Simon
+2026-05-10 18:29:05,993 - INFO - Cliente registrado: Simon
+2026-05-10 18:29:15,357 - INFO - Servicio creado: Reserva de Sala
+2026-05-10 18:29:42,141 - INFO - Servicio creado: Reserva de Sala
+2026-05-10 18:29:49,518 - INFO - Servicio creado: Alquiler de Equipo
+2026-05-10 18:30:05,807 - ERROR - Especialidad 'hola' no válida. Opciones: ['tecnologia', 'finanzas', 'legal', 'marketing']
+2026-05-10 18:30:13,303 - ERROR - Especialidad 'finanzqwq' no válida. Opciones: ['tecnologia', 'finanzas', 'legal', 'marketing']
+2026-05-10 18:30:18,069 - INFO - Servicio creado: Asesoría Corporativa
+2026-05-10 18:30:44,998 - INFO - Reserva #1 confirmada. Cliente: Simon | Costo: $160000.00
+2026-05-10 18:41:16,260 - ERROR - Email invalido ingresado: El email 'simoinq' no tiene un formato válido.
+2026-05-10 18:41:39,339 - ERROR - Telefono invalido ingresado: El teléfono '131231sda' debe contener solo números.
+2026-05-10 18:41:41,552 - INFO - [CLIENTE REGISTRADO] ID:1 | Nombre:1231 | Email:simon@gmail.com
+2026-05-10 18:42:01,022 - INFO - [SERVICIO CREADO] ID:1 | Tipo:Reserva de Sala
+2026-05-10 20:24:57,143 - ERROR - Telefono invalido ingresado: El telefono 'qas' solo debe contener numeros.
+2026-05-10 20:25:17,177 - INFO - [CLIENTE REGISTRADO] ID:1 | Nombre:122 | Email:simon@gmail.com
+2026-05-10 21:01:41,075 - INFO - [SERVICIO CREADO] ID:1 | Tipo:Alquiler de Equipo
+2026-05-10 21:02:09,964 - INFO - [RESERVA CONFIRMADA] ID:1 | Cliente:122 | Servicio:Alquiler de Equipo | Duracion:3.0 | IVA:False | Descuento:0.0 | Total:$240000.00
+2026-05-10 21:02:31,439 - INFO - [RESERVA CANCELADA] ID:1 | Cliente:122
+2026-05-10 21:02:41,332 - INFO - [RESERVA CONFIRMADA] ID:2 | Cliente:122 | Servicio:Alquiler de Equipo | Duracion:2.0 | IVA:False | Descuento:0.0 | Total:$160000.00
+2026-05-10 21:13:01,748 - ERROR - Email invalido ingresado: El email '231@sdco' no es valido.
+2026-05-10 21:13:12,659 - ERROR - Email invalido ingresado: El email 'simonsada' no es valido.
+2026-05-10 21:13:19,950 - ERROR - Email invalido ingresado: El email 'simangoj7' no es valido.
+2026-05-10 21:13:21,466 - ERROR - Email invalido ingresado: El email '@' no es valido.
+2026-05-10 21:13:26,883 - INFO - [CLIENTE REGISTRADO] ID:2 | Nombre:smon | Email:@.
+2026-05-10 21:13:44,272 - INFO - [SERVICIO CREADO] ID:2 | Tipo:Reserva de Sala
+2026-05-10 21:13:56,559 - INFO - [SERVICIO CREADO] ID:3 | Tipo:Reserva de Sala
+2026-05-10 21:14:02,256 - ERROR - Servicio invalido: La capacidad debe ser mayor a cero.
+2026-05-10 21:14:05,025 - ERROR - Servicio invalido: La capacidad debe ser mayor a cero.
+2026-05-10 21:14:05,653 - INFO - [SERVICIO CREADO] ID:4 | Tipo:Reserva de Sala
+2026-05-10 21:14:49,401 - INFO - [RESERVA CONFIRMADA] ID:3 | Cliente:122 | Servicio:Alquiler de Equipo | Duracion:2.0 | IVA:True | Descuento:0.3 | Total:$133280.00
